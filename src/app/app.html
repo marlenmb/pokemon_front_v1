@@ -1,0 +1,26 @@
+<main class="app-shell">
+  <header class="topbar">
+    <div>
+      <h1>Pokemon API UI</h1>
+      <p>Interfaz de usuario para consumir la API en <strong>localhost:8000</strong>.</p>
+    </div>
+
+    <nav class="nav-links">
+      <a routerLink="/pokemons" routerLinkActive="active">Pokémons</a>
+      <a routerLink="/pokemons/new" routerLinkActive="active">Crear Pokémon</a>
+      <a routerLink="/categorias" routerLinkActive="active">Categorías</a>
+      <a routerLink="/tipos" routerLinkActive="active">Tipos</a>
+      <a routerLink="/debilidades" routerLinkActive="active">Debilidades</a>
+      <a routerLink="/habilidades" routerLinkActive="active">Habilidades</a>
+      <a routerLink="/evoluciones" routerLinkActive="active">Evoluciones</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="footer">
+    <span>Proxy activo a <code>/api</code> ? <code>http://localhost:8000</code></span>
+  </footer>
+</main>
